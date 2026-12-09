@@ -1,0 +1,25 @@
+
+:root{color-scheme:light dark;font-family:system-ui,sans-serif;--bg:#f3f6f7;--card:#fff;--line:#d8e0e3;--ink:#142126;--brand:#0b5d66;--warn:#a34700;background:var(--bg);color:var(--ink)}
+@media(prefers-color-scheme:dark){:root{--bg:#10181b;--card:#182327;--line:#2e3e44;--ink:#e6eef0;--warn:#ffb269}}
+*{box-sizing:border-box}body{margin:0}
+header{background:var(--brand);color:#fff;padding:.75rem max(1rem,calc(50% - 32rem));display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
+h1{font-size:1.25rem;margin:0}h2{font-size:1rem;margin:0 0 .75rem}
+nav{display:flex;gap:.25rem}nav button{background:none;border-color:transparent;color:#fff}
+nav button[aria-current]{background:#fff;color:#0b5d66}
+main{max-width:66rem;margin:auto;padding:1rem}
+[role=status]{background:var(--card);border-left:4px solid var(--brand);padding:.75rem}[role=status]:empty{display:none}
+.split{display:grid;grid-template-columns:3fr 2fr;gap:1rem;align-items:start}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem}
+.row{display:flex;gap:.75rem;align-items:center;justify-content:space-between;padding:.65rem 0;border-bottom:1px solid var(--line)}
+.row>:first-child{flex:1;min-width:0;overflow-wrap:anywhere}small{display:block;opacity:.8}
+input,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.45rem .7rem}
+button{cursor:pointer}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #e8a317;outline-offset:2px}
+.row input{width:5rem}.search{width:100%;margin-bottom:1rem}
+.primary{background:var(--brand);color:#fff;border-color:var(--brand);width:100%;font-weight:600}
+form{display:grid;gap:.75rem}label{display:grid;gap:.25rem}
+.badge{font-size:.8rem;border:1px solid var(--line);border-radius:99px;padding:.15rem .6rem;white-space:nowrap}
+.low,.out,.warn{color:var(--warn);border-color:currentColor}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin:1rem 0;font-size:1.1rem}
+.total strong,.big{font-size:2rem;font-variant-numeric:tabular-nums}
+@media(max-width:700px){.split{grid-template-columns:1fr}}
